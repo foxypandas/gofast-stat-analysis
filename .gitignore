@@ -1,0 +1,19 @@
+ # Ignore system files
+.DS_Store
+Thumbs.db
+
+# Ignore Python cache and environments
+__pycache__/
+*.py[cod]
+*.ipynb_checkpoints
+.env
+.venv/
+venv/
+ENV/
+
+# Ignore old versions and backups
+old_versions/
+
+# Optional: ignore data files (if uploading separately)
+# data/*.csv
+
